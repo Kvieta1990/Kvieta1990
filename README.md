@@ -88,11 +88,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Magnetization measurements — Experimental procedures](https://iris2020.net/2026-12-17-mag_measr/)
 - [Magnetization of Ferromagnets and Antiferromagnets](https://iris2020.net/2026-12-15-mag_fm_afm/)
 - [Relativistic and Non-relativistic Spin Splitting](https://iris2020.net/2026-12-11-spin_splitting/)
 - [Crystal Momentum](https://iris2020.net/2026-12-05-crystal_momentum/)
 - [From DFT to Tight-Binding Models and Topological Properties](https://iris2020.net/2026-12-02-dft_to_tb/)
-- [Landau Tubes and Quantum Oscillations](https://iris2020.net/2026-12-01-quantum_oscillations/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.iris2020.net/)
