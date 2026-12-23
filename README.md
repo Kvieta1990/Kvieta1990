@@ -88,11 +88,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Topology in altermagnets: opposite-spin and same-spin band crossings](https://iris2020.net/2026-12-22-altermagnet-topology/)
 - [Half-quantized Hall response, Chern numbers and topological altermagnets through a two-band model](https://iris2020.net/2026-12-21-chern-altermagnet/)
 - [A typical application of altermagnetic materials for neuromorphic computation](https://iris2020.net/2026-12-19-mnte-am-nc/)
 - [Altermagnetic tunnel junctions -- reading a magnet with no net moment](https://iris2020.net/2026-12-19-altermagnetic-tunnel-junction/)
 - [Topological Insulators, the Quantum Spin Hall Effect, and Chern Insulators](https://iris2020.net/2026-12-18-ti_ash_ci/)
-- [Magnetization measurements — Experimental procedures](https://iris2020.net/2026-12-17-mag_measr/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.iris2020.net/)
