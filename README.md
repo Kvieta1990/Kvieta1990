@@ -88,11 +88,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Band crossings in altermagnets, step by step](https://iris2020.net/2026-12-27-altermagnet-band-crossings/)
 - [Seeing altermagnetic domains in MnTe -- XMLD, XMCD and how the film is prepared](https://iris2020.net/2026-12-24-mnte-xmld-xmcd-domains/)
 - [Writing a bit into Mn3Sn -- current pulses, the spin Hall effect and the cluster octupole](https://iris2020.net/2026-12-24-mn3sn-octupole-switching/)
 - [Reading a bit from an altermagnet](https://iris2020.net/2026-12-24-altermagnet_memory/)
 - [Symmetry behind the anomalous Hall effect: Hall vector, Néel vector and magnetization](https://iris2020.net/2026-12-23-hall-vector-symmetry/)
-- [Topology in altermagnets: opposite-spin and same-spin band crossings](https://iris2020.net/2026-12-22-altermagnet-topology/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.iris2020.net/)
