@@ -39,6 +39,8 @@
 <br />
 [How To Make a Fabulous Homepage](https://github.com/SimonAKing/HomePage)
 <br />
+[GitHub Status](https://www.githubstatus.com)
+<br />
 [GitHub Status on X](https://x.com/githubstatus)
 
 ### Useful links
