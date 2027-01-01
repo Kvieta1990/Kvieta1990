@@ -92,11 +92,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Generating Crystal Structures for Topological Altermagnets](https://iris2020.net/2026-12-31-am-gen-ai/)
 - [Magnetic Symmetry, Superconductivity and Energy Gaps](https://iris2020.net/2026-12-30-magnetism_superconductivity/)
 - [About those AI-generated Posts](https://iris2020.net/2026-12-30-ai-gen-notes/)
 - [What topological altermagnets could be used for](https://iris2020.net/2026-12-29-top-am-applications/)
 - [Band crossings in altermagnets, step by step](https://iris2020.net/2026-12-27-altermagnet-band-crossings/)
-- [Seeing altermagnetic domains in MnTe -- XMLD, XMCD and how the film is prepared](https://iris2020.net/2026-12-24-mnte-xmld-xmcd-domains/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.iris2020.net/)
